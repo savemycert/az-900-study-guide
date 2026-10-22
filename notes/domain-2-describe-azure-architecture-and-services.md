@@ -15,12 +15,12 @@ This is the heaviest domain. It covers how Azure is laid out physically and logi
 - **Zones vs pairs:** zones give high availability inside one region; region pairs give disaster recovery across regions.
 - **Logical hierarchy**, top to bottom:
 
-| Level | Role | Remember |
-|---|---|---|
+| Level            | Role                                                           | Remember                                              |
+| ---------------- | -------------------------------------------------------------- | ----------------------------------------------------- |
 | Management group | Groups subscriptions; can be nested to mirror the organization | Settings and access assigned here are inherited below |
-| Subscription | Billing and access boundary; limits and quotas apply here | "Separate invoice" = separate subscription |
-| Resource group | Logical container for a solution's resources | Delete the group = delete everything in it |
-| Resource | One service instance (a VM, a storage account, a VNet) | Lives in exactly one resource group |
+| Subscription     | Billing and access boundary; limits and quotas apply here      | "Separate invoice" = separate subscription            |
+| Resource group   | Logical container for a solution's resources                   | Delete the group = delete everything in it            |
+| Resource         | One service instance (a VM, a storage account, a VNet)         | Lives in exactly one resource group                   |
 
 - Resources in one group can span regions and can be moved to another group.
 - **Azure Resource Manager (ARM):** the deployment and management layer. Every create, update, or delete request, from the portal, command line, or templates, goes through ARM, which authenticates it and checks permissions.
@@ -58,13 +58,13 @@ This is the heaviest domain. It covers how Azure is laid out physically and logi
 
 ## Describe Azure storage services
 
-| Service | Holds | Typical need |
-|---|---|---|
-| Azure Blob Storage | Unstructured objects | Images, video, logs, backups, files served to apps |
-| Azure Files | Managed file shares (SMB or NFS) | Network drive for users or servers, replacing a file server |
-| Azure Queue Storage | Messages | Passing work between parts of an application |
-| Azure Table Storage | NoSQL key-value data | Simple structured, non-relational records |
-| Azure Disk Storage | VM disks | OS and data disks for Azure VMs |
+| Service             | Holds                            | Typical need                                                |
+| ------------------- | -------------------------------- | ----------------------------------------------------------- |
+| Azure Blob Storage  | Unstructured objects             | Images, video, logs, backups, files served to apps          |
+| Azure Files         | Managed file shares (SMB or NFS) | Network drive for users or servers, replacing a file server |
+| Azure Queue Storage | Messages                         | Passing work between parts of an application                |
+| Azure Table Storage | NoSQL key-value data             | Simple structured, non-relational records                   |
+| Azure Disk Storage  | VM disks                         | OS and data disks for Azure VMs                             |
 
 - **Blob Storage** is object storage (blob = binary large object). Blobs sit in **containers** inside a storage account, each with its own web address.
 - **Access tiers (blobs only):** trade storage cost against access cost.

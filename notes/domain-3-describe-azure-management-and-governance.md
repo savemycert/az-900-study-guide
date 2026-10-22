@@ -6,12 +6,12 @@ This domain covers the tools that estimate and control spend, enforce rules and 
 
 - **What drives cost:**
 
-| Factor | Effect |
-|---|---|
-| Resource type | Each service is metered differently; bigger sizes and higher tiers cost more |
-| Usage | You pay for run time and for data stored and accessed |
-| Region | The same service can be priced differently per region |
-| Network traffic | Outbound transfer (egress) is generally billed; inbound usually is not |
+| Factor            | Effect                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------- |
+| Resource type     | Each service is metered differently; bigger sizes and higher tiers cost more                |
+| Usage             | You pay for run time and for data stored and accessed                                       |
+| Region            | The same service can be priced differently per region                                       |
+| Network traffic   | Outbound transfer (egress) is generally billed; inbound usually is not                      |
 | Subscription type | Pay-as-you-go, Enterprise Agreement, free or student offers carry different rates and terms |
 
 - **Three cost tools, three moments:**
@@ -52,19 +52,19 @@ This domain covers the tools that estimate and control spend, enforce rules and 
   - Group policies into **initiatives** and assign them at management group, subscription, or resource group scope.
 - **Policy vs RBAC:**
 
-| | Azure RBAC | Azure Policy |
-|---|---|---|
-| Controls | Who can act | What configuration is allowed |
-| Evaluates | Identity and assigned role | Properties of the resource |
-| Example | Alice can create VMs | New VMs must be in an approved region |
+|           | Azure RBAC                 | Azure Policy                          |
+| --------- | -------------------------- | ------------------------------------- |
+| Controls  | Who can act                | What configuration is allowed         |
+| Evaluates | Identity and assigned role | Properties of the resource            |
+| Example   | Alice can create VMs       | New VMs must be in an approved region |
 
 - A user with full RBAC rights can still be blocked by a policy. The two apply together.
 - **Resource locks:** stop accidental deletion or change. Set on a subscription, resource group, or resource, and they apply to everyone regardless of role. The lock must be removed before the blocked action can happen.
 
-| Lock | Read | Modify | Delete |
-|---|---|---|---|
-| CanNotDelete | Yes | Yes | No |
-| ReadOnly | Yes | No | No |
+| Lock         | Read | Modify | Delete |
+| ------------ | ---- | ------ | ------ |
+| CanNotDelete | Yes  | Yes    | No     |
+| ReadOnly     | Yes  | No     | No     |
 
 - **Traps:**
   - "Prevent accidental deletion" is a lock (CanNotDelete), not RBAC or Policy.
@@ -79,11 +79,11 @@ This domain covers the tools that estimate and control spend, enforce rules and 
 - **Azure Cloud Shell:** a browser-based shell opened from the portal, already signed in, with a **Bash** or **PowerShell** experience. The Azure CLI and Azure PowerShell come preinstalled. No local install needed.
 - **Azure CLI vs Azure PowerShell:** both cross-platform (Windows, macOS, Linux), both script and automate the same tasks; they differ in style.
 
-| | Azure CLI | Azure PowerShell |
-|---|---|---|
-| Form | Commands starting with `az` | Modules of Verb-Noun cmdlets |
-| Example | `az group create` | `New-AzResourceGroup` |
-| Suits | Bash and cross-platform scripting | PowerShell and Windows automation |
+|         | Azure CLI                         | Azure PowerShell                  |
+| ------- | --------------------------------- | --------------------------------- |
+| Form    | Commands starting with `az`       | Modules of Verb-Noun cmdlets      |
+| Example | `az group create`                 | `New-AzResourceGroup`             |
+| Suits   | Bash and cross-platform scripting | PowerShell and Windows automation |
 
 - Cloud Shell is where you run commands. The CLI and PowerShell are the command sets.
 - **Azure Arc:** brings resources that run outside Azure (on-premises servers, other clouds, edge) under Azure management, giving one **control plane**. Connected resources can be put in resource groups, tagged, governed with policies, and seen in the portal while they keep running where they are. Supports servers, Kubernetes clusters, and some data services. Cues: "hybrid", "multicloud", "manage on-premises servers from Azure".
@@ -114,13 +114,13 @@ This domain covers the tools that estimate and control spend, enforce rules and 
   - **Azure Monitor alerts:** a rule on a metric or log condition fires an **action group** (email, SMS, push, webhook, automation).
   - **Application Insights:** application performance monitoring (APM) for web apps: response times, failure rates, request volumes, dependencies, usage.
 
-| Question | Tool |
-|---|---|
-| How can I improve cost, security, or reliability of my resources? | Azure Advisor |
-| Is an Azure outage or maintenance affecting me? | Azure Service Health |
-| How are my apps and resources behaving? | Azure Monitor |
-| Where do I query logs? | Log Analytics (KQL) |
-| Why is my web app slow or failing? | Application Insights |
+| Question                                                          | Tool                 |
+| ----------------------------------------------------------------- | -------------------- |
+| How can I improve cost, security, or reliability of my resources? | Azure Advisor        |
+| Is an Azure outage or maintenance affecting me?                   | Azure Service Health |
+| How are my apps and resources behaving?                           | Azure Monitor        |
+| Where do I query logs?                                            | Log Analytics (KQL)  |
+| Why is my web app slow or failing?                                | Application Insights |
 
 - **Traps:**
   - Advisor recommends. Monitor measures. Service Health reports on Azure itself.

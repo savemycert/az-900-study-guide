@@ -10,32 +10,33 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Which statement best defines cloud computing?** Choose one.
 
-- **a.** A high-speed internet connection sold by a telecommunications company
-- **b.** A single application that stores files only on a local hard drive
-- **c.** Buying and installing physical servers in your own room and maintaining them yourself
-- **d.** The delivery of computing services such as compute, storage, and networking over the internet on a pay-as-you-go basis
+- **a.** Sharing computing resources between branch offices over a private wide area network
+- **b.** Leasing dedicated servers on a multi-year contract that is billed whether used or not
+- **c.** Running computing workloads on servers your own IT team buys, houses, and maintains
+- **d.** Renting compute, storage, and networking over the internet and paying for what you use
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: d**
 
-- **a** ❌ Connectivity alone is not cloud computing; the cloud provides compute, storage, and networking resources you rent on demand.
-- **b** ❌ Local file storage on one device is not cloud computing, which delivers shared resources over the internet.
-- **c** ❌ This describes a traditional on-premises datacenter, which is what cloud computing replaces.
-- **d** ✅ This captures the core definition: on-demand delivery of compute, storage, and networking over the internet, paid as you use it.
+- **a** ❌ A private WAN only connects your own sites; it does not deliver rentable compute, storage, and networking services from a provider.
+- **b** ❌ A fixed multi-year lease charges for capacity regardless of use, so it lacks the on-demand, pay-for-use character of cloud computing.
+- **c** ❌ This is a traditional on-premises datacenter: you buy and own the hardware up front, which is what cloud computing replaces.
+- **d** ✅ Cloud computing is the delivery of computing services over the internet, rented on demand and billed for what you consume.
 
-**The concept.** Cloud computing is the on-demand delivery of computing services over the internet.
+**The concept.** Cloud computing is the on-demand delivery of computing services over the internet, paid for as you use them.
 
-**Why this is correct.** The correct answer names the three service categories (compute, storage, networking) delivered over the internet on a pay-as-you-go basis, which is the exam definition. Buying and running your own servers is on-premises, not cloud; a local-only app and an internet connection are neither the delivery of rentable resources nor pay-as-you-go.
+**Why this is correct.** The definition has two parts: the services (compute, storage, networking) are delivered over the internet by a provider, and you rent them on demand rather than owning them, paying for what you use. Running your own servers is on-premises; a multi-year lease bills you whether or not you use the capacity; and a private WAN between your own offices delivers no provider services at all.
 
 **How to reason it out**
 
-1. Recall that cloud computing means renting technology rather than owning it.
-2. Check that the answer mentions delivery of resources over the internet.
-3. Confirm it includes the pay-as-you-go idea, which separates it from on-premises.
+1. Look for both halves of the definition: delivered over the internet, and rented rather than owned.
+2. Reject anything where you buy and own the hardware (on-premises).
+3. Reject arrangements billed regardless of use, which are not pay-as-you-go.
+4. Choose the option that rents compute, storage, and networking and bills for use.
 
-> **Exam tip:** Cloud computing is the on-demand delivery of compute, storage, and networking over the internet, paid for as you use it.
+> **Exam tip:** Cloud computing = renting compute, storage, and networking over the internet, paying only for what you use.
 
 </details>
 
@@ -47,34 +48,34 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe cloud concepts*
 
-**A company can create a virtual machine in Microsoft Azure in minutes and switch it off when it is no longer needed. Which characteristic of cloud computing does this describe?** Choose one.
+**A developer needs a test server. In the Azure portal she creates a virtual machine in a few minutes, with no purchase order or wait for hardware, and deletes it when testing ends. Which cloud computing characteristic does this show?** Choose one.
 
-- **a.** Physical ownership of the datacenter
-- **b.** A capital expense
-- **c.** A private deployment model
-- **d.** On-demand access to resources
+- **a.** Capital expenditure on server capacity in advance
+- **b.** Shared responsibility for securing the resources
+- **c.** Dedicated single-tenant hardware for each customer
+- **d.** On-demand provisioning and release of resources
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: d**
 
-- **a** ❌ In the cloud the provider owns the datacenter; the customer does not own or house the hardware.
-- **b** ❌ A capital expense is a large up-front purchase of owned hardware, not the ability to turn resources on and off quickly.
-- **c** ❌ A private cloud describes who uses the hardware, not the speed of provisioning resources on demand.
-- **d** ✅ Requesting resources when needed and releasing them when done is exactly what on-demand access means.
+- **a** ❌ Capital expenditure means buying hardware up front; the developer bought nothing and raised no purchase order.
+- **b** ❌ Shared responsibility describes who secures which layer; the scenario is about how quickly the server was obtained and released.
+- **c** ❌ Dedicated single-tenant hardware describes a private cloud, and nothing in the scenario says the VM runs on dedicated hardware.
+- **d** ✅ Creating a resource in minutes when needed and removing it when finished is on-demand provisioning, a defining trait of cloud computing.
 
-**The concept.** On-demand provisioning lets you start and stop resources quickly.
+**The concept.** On-demand provisioning lets you obtain resources in minutes and release them when you no longer need them.
 
-**Why this is correct.** Creating a resource in minutes and stopping it when done is the definition of on-demand access. A capital expense is about buying assets, a private model is about who shares the hardware, and datacenter ownership belongs to the provider, so none of those describe rapid provisioning.
+**Why this is correct.** The deciding details are speed and reversibility: the VM existed within minutes without buying hardware, and it was removed when the work ended. That is on-demand provisioning and release. Shared responsibility is about security duties, dedicated hardware is a private-cloud trait, and capital expenditure is the up-front purchase the developer avoided.
 
 **How to reason it out**
 
-1. Identify the behavior: resources appear in minutes and stop when unused.
-2. Match that behavior to on-demand access.
-3. Eliminate options about cost type, deployment model, and ownership.
+1. Note what happened: a server appeared in minutes and was deleted afterwards.
+2. Ask which characteristic is about getting and releasing resources when needed.
+3. Rule out the security split, the deployment-model trait, and the up-front spending type.
 
-> **Exam tip:** Turning resources on in minutes and off when done is on-demand access, a hallmark of cloud computing.
+> **Exam tip:** Get it in minutes, give it back when done: that is on-demand provisioning in the cloud.
 
 </details>
 
@@ -86,34 +87,34 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe cloud concepts*
 
-**In the consumption-based model, what does an organization pay for?** Choose one.
+**Under the consumption-based model, what does an organization pay for?** Choose one.
 
-- **a.** The full capacity of a datacenter bought up front
-- **b.** Only the resources it actually uses, for as long as it uses them
-- **c.** A fixed annual fee regardless of usage
-- **d.** Hardware it owns and depreciates over several years
+- **a.** A fixed monthly fee for an agreed amount of capacity, used or not
+- **b.** The resources it actually uses, for as long as it uses them
+- **c.** Enough capacity for its forecast peak, bought before it is needed
+- **d.** Hardware it purchases once and then depreciates over several years
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: b**
 
-- **a** ❌ Buying full capacity up front is a capital expense, the opposite of paying only for what you consume.
-- **b** ✅ The consumption-based model bills strictly for resources consumed, with no charge for idle capacity.
-- **c** ❌ A flat fixed fee is not consumption-based; consumption billing varies with what you use.
-- **d** ❌ Owning and depreciating hardware describes on-premises CapEx, not the consumption-based cloud model.
+- **a** ❌ A fixed fee for agreed capacity is charged whether or not the capacity is used, which is the opposite of paying by consumption.
+- **b** ✅ The consumption-based model bills for the resources consumed and only for the time they are consumed.
+- **c** ❌ Buying for a forecast peak in advance is traditional capacity planning, which the consumption model removes.
+- **d** ❌ Purchasing and depreciating hardware is a capital expense on owned assets, not consumption-based billing.
 
-**The concept.** The consumption-based model charges only for resources actually used.
+**The concept.** The consumption-based model charges only for the resources used, for as long as they are used.
 
-**Why this is correct.** By definition you pay for what you consume and for as long as you consume it, with no up-front purchase and no charge for idle capacity. A fixed fee, buying full capacity, and owning depreciating hardware all describe non-consumption or on-premises models.
+**Why this is correct.** With the consumption-based model you rent resources and release them when done, paying for what you used and nothing more. A fixed fee for agreed capacity charges for idle capacity; buying for a forecast peak and depreciating purchased hardware are both up-front, ownership-based spending that the model replaces.
 
 **How to reason it out**
 
-1. Recall the phrase pay only for what you use.
-2. Match it to paying for actual usage.
-3. Reject fixed fees and up-front hardware purchases.
+1. Recall that consumption-based billing tracks actual usage over time.
+2. Reject options that charge regardless of usage (fixed fees).
+3. Reject options that buy capacity or hardware in advance.
 
-> **Exam tip:** The consumption-based model means paying only for the resources you use, with no charge for idle capacity.
+> **Exam tip:** Consumption-based means you pay for what you use, for as long as you use it, and nothing for idle capacity.
 
 </details>
 
@@ -125,11 +126,11 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe cloud concepts*
 
-**Which cloud benefit is best described as keeping an application running with as little downtime as possible?** Choose one.
+**Which cloud benefit is best described as keeping an application running and reachable for users, with as little downtime as possible, even when individual components fail?** Choose one.
 
-- **a.** Elasticity
+- **a.** Performance predictability
 - **b.** High availability
-- **c.** Vertical scaling
+- **c.** Elasticity
 - **d.** Governance
 
 <details>
@@ -137,22 +138,22 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Answer: b**
 
-- **a** ❌ Elasticity is automatic scaling to match demand, not the goal of minimizing downtime.
-- **b** ✅ High availability means keeping an application up and available with minimal downtime.
-- **c** ❌ Vertical scaling changes a resource's power; it is not the benefit of minimal downtime.
-- **d** ❌ Governance is about enforcing rules and standards, not keeping an application running.
+- **a** ❌ Performance predictability is about the application performing consistently as demand changes; it does not describe keeping the application up with minimal downtime.
+- **b** ✅ High availability is keeping an application up and reachable whenever users need it, with minimal downtime.
+- **c** ❌ Elasticity is resources being added and removed automatically as demand changes; it is about capacity, not about minimizing downtime.
+- **d** ❌ Governance is setting and enforcing rules and standards across resources, not keeping an application running.
 
-**The concept.** High availability keeps applications running with minimal downtime.
+**The concept.** High availability keeps an application running with minimal downtime.
 
-**Why this is correct.** By definition, high availability is keeping an application up and available whenever users need it, with as little downtime as possible. Elasticity is about automatic scaling, governance is about rules, and vertical scaling is about resource power, so none describe minimizing downtime.
+**Why this is correct.** High availability is the benefit that keeps an application up and reachable with as little downtime as possible; providers express it as an uptime percentage in their service-level agreements. Elasticity is about matching capacity to demand and performance predictability is about consistent performance; neither is the definition of minimal downtime, and governance is about rules and standards.
 
 **How to reason it out**
 
-1. Note the trigger: keep the application running with minimal downtime.
-2. Match minimal downtime to high availability.
-3. Eliminate scaling and governance benefits.
+1. Find the requirement in the stem: the application stays running and reachable with minimal downtime.
+2. Recall that uptime and minimal downtime define high availability.
+3. Set aside the capacity and performance benefits (elasticity, performance predictability) and the rules benefit (governance).
 
-> **Exam tip:** Keeping an application running with minimal downtime is high availability.
+> **Exam tip:** Minimal downtime is the signal for high availability.
 
 </details>
 
@@ -167,9 +168,9 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 **Which cloud service type rents you fundamental computing resources such as virtual machines, storage, and networking, while you manage the operating system and everything above it?** Choose one.
 
 - **a.** Infrastructure as a Service (IaaS)
-- **b.** A public cloud deployment model
-- **c.** Platform as a Service (PaaS)
-- **d.** Software as a Service (SaaS)
+- **b.** Platform as a Service (PaaS)
+- **c.** Software as a Service (SaaS)
+- **d.** Serverless computing (Function as a Service)
 
 <details>
 <summary>Show answer and explanation</summary>
@@ -177,19 +178,19 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 **Answer: a**
 
 - **a** ✅ IaaS rents the raw infrastructure; the provider runs the hardware and virtualization while you manage the operating system upward.
-- **b** ❌ Public cloud is a deployment model that describes where resources run, not a service type that defines the responsibility split.
-- **c** ❌ In PaaS the provider manages the operating system and runtime for you, so you do not manage the OS.
-- **d** ❌ SaaS delivers finished software with the provider managing nearly the whole stack, not rented infrastructure you administer.
+- **b** ❌ In PaaS the provider manages the operating system and runtime for you, so you do not manage the OS.
+- **c** ❌ SaaS delivers finished software with the provider managing nearly the whole stack, not rented infrastructure you administer.
+- **d** ❌ Serverless (Function as a Service) runs your code on demand with no virtual machines to rent or operating system to manage, the opposite of this description.
 
-**The concept.** Infrastructure as a Service (IaaS) provides rented computing infrastructure such as virtual machines, storage, and networking.
+**The concept.** Infrastructure as a Service (IaaS) rents computing infrastructure such as virtual machines, storage, and networking, and leaves the operating system and everything above it to you.
 
-**Why this is correct.** IaaS hands you the lowest layers as a managed service but leaves the operating system and everything above it to you, which matches the description exactly. PaaS is wrong because the provider also manages the OS and runtime. SaaS is wrong because it is finished software, not rented infrastructure. Public cloud is a deployment model, not a service type.
+**Why this is correct.** IaaS hands you the lowest layers as a service but leaves the operating system and everything above it to you, which matches the description exactly. PaaS is wrong because the provider also manages the OS and runtime. SaaS is wrong because it is a finished application, not infrastructure you administer. Serverless computing removes servers and the OS from your view entirely, so there is nothing for you to manage at the OS level.
 
 **How to reason it out**
 
 1. Identify the clue: you manage the operating system and everything above it.
-2. Recall that IaaS gives you infrastructure while leaving the OS to you.
-3. Rule out PaaS and SaaS, where the provider manages the OS.
+2. Recall that only IaaS leaves the operating system to the customer.
+3. Rule out PaaS, SaaS, and serverless, where the provider manages the OS.
 
 > **Exam tip:** IaaS = rented infrastructure where you still manage the operating system yourself.
 
@@ -205,20 +206,20 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **An online shop adds extra Azure capacity for its busy December period and removes it in January, paying only for the weeks it used the extra capacity. Which cloud concept does this illustrate?** Choose one.
 
-- **a.** The shared responsibility model
-- **b.** A hybrid cloud deployment
+- **a.** A hybrid cloud deployment
+- **b.** A capital expense
 - **c.** The consumption-based model
-- **d.** A capital expense
+- **d.** The shared responsibility model
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: c**
 
-- **a** ❌ Shared responsibility is about who secures which layer, not about paying for capacity you use.
-- **b** ❌ Hybrid describes connecting public and private clouds, not paying only for temporary capacity.
+- **a** ❌ Hybrid describes connecting public and private clouds, not paying only for temporary capacity.
+- **b** ❌ A capital expense is an up-front purchase of owned assets, the opposite of paying only for capacity used briefly.
 - **c** ✅ Paying only for the capacity used during the busy period is the pay-as-you-go, consumption-based model.
-- **d** ❌ A capital expense is an up-front purchase of owned assets, the opposite of paying only for capacity used briefly.
+- **d** ❌ Shared responsibility is about who secures which layer, not about paying for capacity you use.
 
 **The concept.** Paying only for temporary, used capacity is consumption-based pricing.
 
@@ -245,31 +246,31 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 **Which term describes one or more physically separate datacenters within a single Azure region, each with independent power, cooling, and networking?** Choose one.
 
 - **a.** Availability zone
-- **b.** Region pair
-- **c.** Geography
-- **d.** Resource group
+- **b.** Availability set
+- **c.** Sovereign region
+- **d.** Region pair
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: a**
 
-- **a** ✅ An availability zone is one or more physically separate datacenters inside a region, each with its own power, cooling, and networking, so a single datacenter failure does not take down resources in another zone.
-- **b** ❌ A region pair joins two separate regions hundreds of miles apart for disaster recovery, not separate datacenters within one region.
-- **c** ❌ A geography is a larger grouping of regions used for data-residency and compliance, not the separate datacenters inside a single region.
-- **d** ❌ A resource group is a logical container for resources; it has nothing to do with physical datacenter separation.
+- **a** ✅ An availability zone is one or more physically separate datacenters inside a region, each with independent power, cooling, and networking, so one datacenter failing does not take down resources in another zone.
+- **b** ❌ An availability set spreads virtual machines across fault and update domains (racks) inside a datacenter; it does not describe separate datacenters with their own power and cooling.
+- **c** ❌ A sovereign region is an isolated instance of Azure, such as Azure Government, kept apart from the global cloud for compliance; it is a whole cloud, not a datacenter grouping inside a region.
+- **d** ❌ A region pair links two whole regions (usually in the same geography) for geo-replication and recovery sequencing; it is not a set of datacenters inside one region.
 
 **The concept.** Availability zones are physically separate datacenters within one Azure region.
 
-**Why this is correct.** An availability zone is defined as one or more physically separate datacenters in a region with independent power, cooling, and networking, so it protects against a single datacenter failing. A region pair is about two whole regions far apart, a geography is a broad grouping of regions, and a resource group is a logical (not physical) container, so none of those match the definition.
+**Why this is correct.** The defining facts of an availability zone are: inside one region, physically separate, and independent power, cooling, and networking. An availability set is the tempting near-twin, but it only separates racks (fault and update domains) inside a datacenter. A region pair spans two regions, and a sovereign region is an entire isolated Azure cloud.
 
 **How to reason it out**
 
-1. Look for the trigger: physically separate datacenters inside one region.
-2. Match that phrase to the availability zone definition.
-3. Rule out region pair, geography, and resource group as different-scope concepts.
+1. Note the scope: separate datacenters, but still inside a single region.
+2. Match that scope to availability zones.
+3. Separate it from availability sets (racks inside a datacenter), region pairs (two regions) and sovereign regions (isolated clouds).
 
-> **Exam tip:** Physically separate datacenters within a region equals availability zones.
+> **Exam tip:** Separate datacenters inside one region, each with its own power, cooling and network: availability zones.
 
 </details>
 
@@ -281,34 +282,35 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe Azure architecture and services*
 
-**An organization wants two Azure regions that are hundreds of miles apart so it can recover if one entire region suffers a major outage. Which Azure concept provides this?** Choose one.
+**A company in Canada Central wants Azure to copy its storage account data automatically to a second region in the same geography, so that a disaster affecting the whole primary region does not destroy the only copy. Which configuration meets this need?** Choose one.
 
-- **a.** Subscription
-- **b.** Region pair
-- **c.** Availability zone
-- **d.** Management group
+- **a.** Geo-redundant storage that replicates to East US
+- **b.** Geo-redundant storage that replicates to Canada East
+- **c.** Zone-redundant storage across Canada Central's zones
+- **d.** Geo-redundant storage to a region the company picks
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: b**
 
-- **a** ❌ A subscription is a billing and access boundary, not a mechanism for regional disaster recovery.
-- **b** ✅ Region pairs join two regions in the same geography at least hundreds of miles apart, supporting disaster recovery and data replication if an entire region goes down.
-- **c** ❌ Availability zones protect against a single datacenter failing inside one region, not against an entire region going down.
-- **d** ❌ A management group organizes multiple subscriptions; it does not provide geographic resilience.
+- **a** ❌ Geo-redundant storage replicates only to the primary region's pair, and East US is in the United States geography, not Canada, so this configuration does not exist and would break the same-geography requirement.
+- **b** ✅ Canada Central is paired with Canada East in the Canada geography, and geo-redundant storage replicates asynchronously to the paired region, so a copy survives a region-wide disaster.
+- **c** ❌ Zone-redundant storage spreads copies across the availability zones of Canada Central, but every zone is inside that one region, so a region-wide disaster affects every copy.
+- **d** ❌ Geo-redundant storage does not let you choose the secondary region; the secondary is always the primary region's pair (Canada East for Canada Central).
 
-**The concept.** Region pairs provide disaster recovery across two distant regions.
+**The concept.** Geo-redundant storage replicates to the primary region's pair, which for most regions is a second region in the same geography.
 
-**Why this is correct.** A region pair links two regions hundreds of miles apart so a single large event is unlikely to affect both, which is exactly the region-outage protection described. Availability zones only cover a datacenter failure inside one region, while subscriptions and management groups are logical billing and organization boundaries, not resilience features.
+**Why this is correct.** The requirement is an automatic copy in a different region that is still in the same geography. Geo-redundant storage (GRS) copies data to the primary region's paired region, and Canada Central's pair is Canada East. Zone-redundant storage is tempting because it adds resilience, but it never leaves the region. GRS cannot target an arbitrary region: the secondary is fixed by the pairing, so neither East US nor a region of your choosing is possible.
 
 **How to reason it out**
 
-1. Identify the need: recovery from an entire region failing.
-2. Recall that region pairs sit hundreds of miles apart for disaster recovery.
-3. Reject availability zones (within-region) and the logical boundaries.
+1. Spot the scope of failure: the whole primary region.
+2. Rule out anything that stays inside the region, such as zone-redundant storage.
+3. Recall that GRS always replicates to the region pair, which you cannot choose.
+4. Canada Central's pair is Canada East, in the same geography.
 
-> **Exam tip:** Protection against a whole region failing points to region pairs.
+> **Exam tip:** GRS copies to the region pair, fixed by Azure; zone-redundant storage never leaves the region.
 
 </details>
 
@@ -322,32 +324,32 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **In Azure, what is a resource group?** Choose one.
 
-- **a.** A physical datacenter where resources run
-- **b.** A billing boundary that receives the invoice for usage
-- **c.** A logical container that holds related resources for a solution
-- **d.** A container that organizes multiple subscriptions
+- **a.** A group of physical datacenters inside one Azure region
+- **b.** A billing boundary that produces its own separate invoice
+- **c.** A logical container for resources that share a lifecycle
+- **d.** A container that groups several subscriptions together
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: c**
 
-- **a** ❌ A datacenter is the physical building; a resource group is a logical grouping, not a physical location.
-- **b** ❌ The billing boundary is the subscription, not the resource group.
+- **a** ❌ Physically separate datacenters inside a region are availability zones; a resource group is logical, not physical.
+- **b** ❌ The boundary that gets its own bill is the subscription; resource groups can be used to view costs but do not produce invoices.
 - **c** ✅ A resource group is a logical container that holds related resources so they can be deployed, managed, and deleted together.
-- **d** ❌ Organizing multiple subscriptions is the job of a management group, not a resource group.
+- **d** ❌ Grouping several subscriptions is the job of a management group; a resource group sits inside one subscription.
 
 **The concept.** A resource group is a logical container for related resources.
 
-**Why this is correct.** A resource group logically groups related resources so you can manage them as one unit; it is not a billing boundary (that is the subscription), not a physical datacenter, and not a container of subscriptions (that is a management group).
+**Why this is correct.** A resource group logically groups resources that are managed together, typically because they share a lifecycle. The subscription is the billing boundary, availability zones are physical datacenter groupings, and management groups organize subscriptions.
 
 **How to reason it out**
 
-1. Recall the definition of a resource group as a logical container.
-2. Separate it from the subscription (billing) and management group (subscription organization).
-3. Note that a resource group is logical, not a physical datacenter.
+1. Recall the definition: a logical container for related resources.
+2. Remember which level does billing (subscription) and which groups subscriptions (management group).
+3. Reject anything physical, because resource groups are purely logical.
 
-> **Exam tip:** A resource group is a logical container for related resources, nothing more.
+> **Exam tip:** A resource group is a logical container for resources that are managed together.
 
 </details>
 
@@ -363,8 +365,8 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 - **a.** Azure Functions
 - **b.** Azure Kubernetes Service
-- **c.** Azure Virtual Machines
-- **d.** Azure App Service
+- **c.** Azure App Service
+- **d.** Azure Virtual Machines
 
 <details>
 <summary>Show answer and explanation</summary>
@@ -373,8 +375,8 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 - **a** ✅ Azure Functions is a serverless service that runs your code only when a trigger fires and bills per execution, so idle code costs almost nothing.
 - **b** ❌ Azure Kubernetes Service orchestrates containers at scale; it is not a serverless pay-per-execution function service.
-- **c** ❌ Virtual machines run continuously and require you to manage the operating system; they are not serverless or pay-per-execution.
-- **d** ❌ App Service is a platform for hosting web apps and APIs, not a per-execution serverless code runner.
+- **c** ❌ App Service is a platform for hosting web apps and APIs, not a per-execution serverless code runner.
+- **d** ❌ Virtual machines run continuously and require you to manage the operating system; they are not serverless or pay-per-execution.
 
 **The concept.** Azure Functions is serverless, event-driven, and billed per execution.
 
@@ -401,9 +403,9 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 **A developer needs to store large numbers of images, videos, and backup files as unstructured objects that applications read by their own web address. Which Azure storage service fits this need?** Choose one.
 
 - **a.** Azure Blob Storage
-- **b.** Azure Queue Storage
-- **c.** Azure Files
-- **d.** Azure Table Storage
+- **b.** Azure Table Storage
+- **c.** Azure Queue Storage
+- **d.** Azure Files
 
 <details>
 <summary>Show answer and explanation</summary>
@@ -411,9 +413,9 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 **Answer: a**
 
 - **a** ✅ Blob Storage is object storage for unstructured data such as images, video, and backups, and each blob has its own web address.
-- **b** ❌ Queue Storage holds messages passed between application components, not media files.
-- **c** ❌ Azure Files provides managed file shares mounted like a network drive, not individually addressed objects.
-- **d** ❌ Table Storage is a NoSQL key-value store for structured records, not unstructured media.
+- **b** ❌ Table Storage is a NoSQL key-value store for structured records, not unstructured media.
+- **c** ❌ Queue Storage holds messages passed between application components, not media files.
+- **d** ❌ Azure Files provides managed file shares mounted like a network drive, not individually addressed objects.
 
 **The concept.** Azure Blob Storage is object storage for unstructured data.
 
@@ -439,8 +441,8 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Which Azure service is the cloud-based identity and directory service, formerly known as Azure Active Directory (Azure AD), that stores user accounts and verifies sign-ins?** Choose one.
 
-- **a.** Azure RBAC
-- **b.** Microsoft Defender for Cloud
+- **a.** Microsoft Defender for Cloud
+- **b.** Azure RBAC
 - **c.** Microsoft Entra Domain Services
 - **d.** Microsoft Entra ID
 
@@ -449,8 +451,8 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Answer: d**
 
-- **a** ❌ Azure RBAC assigns roles for authorization; it is not the directory that stores accounts.
-- **b** ❌ Defender for Cloud monitors security posture and workloads, not an identity directory.
+- **a** ❌ Defender for Cloud monitors security posture and workloads, not an identity directory.
+- **b** ❌ Azure RBAC assigns roles for authorization; it is not the directory that stores accounts.
 - **c** ❌ Domain Services adds managed traditional domain features; it is not the renamed Azure AD directory itself.
 - **d** ✅ Microsoft Entra ID is Azure's cloud identity and directory service, formerly named Azure Active Directory (Azure AD).
 
@@ -476,34 +478,34 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe Azure architecture and services*
 
-**Which level of the Azure hierarchy acts as the billing and access boundary that holds resource groups?** Choose one.
+**Which Azure construct is described as both a billing boundary and an access control boundary?** Choose one.
 
-- **a.** Management group
+- **a.** Resource group
 - **b.** Subscription
-- **c.** Resource
-- **d.** Resource group
+- **c.** Microsoft Entra tenant
+- **d.** Management group
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: b**
 
-- **a** ❌ A management group sits above subscriptions to organize them; it is not itself the billing boundary.
-- **b** ✅ A subscription is a billing and access boundary that holds resource groups and receives the bill for the usage inside them.
-- **c** ❌ A resource is a single manageable item such as a virtual machine, not a billing boundary.
-- **d** ❌ A resource group is a logical container for resources, not the billing boundary.
+- **a** ❌ A resource group is a logical container where access can be assigned, but it is not a billing boundary that generates its own invoice.
+- **b** ✅ A subscription receives its own bill for the usage inside it and is a boundary where access is assigned, so it is both a billing and an access control boundary.
+- **c** ❌ A Microsoft Entra tenant is the identity directory that subscriptions trust for sign-in; it is not the billing boundary for Azure resource usage.
+- **d** ❌ A management group organizes subscriptions and passes settings down to them, but billing happens per subscription, not per management group.
 
-**The concept.** The subscription is the billing and access boundary.
+**The concept.** The subscription is both the billing boundary and an access control boundary.
 
-**Why this is correct.** The subscription receives the bill and is the boundary for assigning access and enforcing limits, and it contains resource groups. A resource group only organizes resources, a management group organizes subscriptions, and a resource is a single service instance.
+**Why this is correct.** Microsoft describes a subscription as a billing boundary (separate billing reports and invoices per subscription) and an access control boundary (access policies are applied at subscription level). Resource groups and management groups can also carry access assignments, which makes them tempting, but neither is a billing boundary. The Entra tenant is the identity directory, not where usage is billed.
 
 **How to reason it out**
 
-1. Identify the described role: billing and access boundary holding resource groups.
-2. Match it to the subscription.
-3. Distinguish it from resource groups, management groups, and individual resources.
+1. Look for the construct that is both billing and access.
+2. Access can be assigned at several levels, so billing decides it.
+3. Billing is per subscription.
 
-> **Exam tip:** The subscription is the billing and access boundary in Azure.
+> **Exam tip:** Subscription = billing boundary + access control boundary.
 
 </details>
 
@@ -554,34 +556,35 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe Azure management and governance*
 
-**Your team is planning a new solution and wants an estimated monthly cost of the Azure services before any resources are deployed. Which tool should you use?** Choose one.
+**Your team is designing a new web solution and needs an estimated monthly cost of the Azure services it will use before anything is created in the subscription. Which tool should you use?** Choose one.
 
-- **a.** Azure Advisor
-- **b.** The Total Cost of Ownership (TCO) Calculator
-- **c.** Microsoft Cost Management
-- **d.** The Azure Pricing Calculator
+- **a.** An Azure Migrate business case
+- **b.** Cost analysis in Microsoft Cost Management
+- **c.** Azure Advisor cost recommendations
+- **d.** The Azure pricing calculator
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: d**
 
-- **a** ❌ Azure Advisor gives recommendations on existing resources; it does not build a pre-deployment cost estimate.
-- **b** ❌ The TCO Calculator compares an on-premises environment with Azure; it is not used to price a specific set of planned Azure services.
-- **c** ❌ Cost Management reports on actual spend after resources are running; it cannot estimate a design that does not exist yet.
-- **d** ✅ The Pricing Calculator estimates the cost of Azure services you configure by hand, so it is the right tool for projecting cost before deployment.
+- **a** ❌ An Azure Migrate business case is built from discovered on-premises servers you plan to migrate, not from a new design with no existing workload.
+- **b** ❌ Cost analysis reports on spend that has already happened in a subscription; a design that has not been deployed has no costs to analyze.
+- **c** ❌ Advisor recommends savings on resources that are already running; it does not price a solution that does not exist yet.
+- **d** ✅ The pricing calculator lets you add the planned services, choose sizes, regions and hours, and returns an estimated monthly total without provisioning anything.
 
-**The concept.** The Azure Pricing Calculator projects the cost of a proposed workload before it is deployed.
+**The concept.** The Azure pricing calculator estimates the cost of a planned configuration before deployment.
 
-**Why this is correct.** The Pricing Calculator lets you add services and settings and returns an estimated monthly total, which is exactly what pre-deployment planning needs. Cost Management only reports real spend after deployment, the TCO Calculator answers the on-premises-versus-Azure question, and Advisor gives optimization recommendations on live resources, so none of those fit an estimate for a design that does not exist yet.
+**Why this is correct.** The pricing calculator is a modelling tool: you add the services you intend to use, set options such as size, region, tier and hours, and it returns an estimate. Nothing is provisioned and nothing is charged. Cost analysis and Advisor both work from resources that already exist, and an Azure Migrate business case starts from on-premises servers that are being migrated, so neither fits a brand-new design with nothing deployed.
 
 **How to reason it out**
 
-1. Note the key phrase: estimate cost before deploying.
-2. Match a pre-deployment estimate to the Pricing Calculator.
-3. Rule out tools that need live resources or answer a different question.
+1. Note that nothing exists in the subscription yet.
+2. Rule out tools that read real usage (cost analysis, Advisor).
+3. Rule out migration tooling, which starts from existing on-premises servers.
+4. Pick the pricing calculator for a pre-deployment estimate.
 
-> **Exam tip:** Estimate cost before deploying with the Azure Pricing Calculator.
+> **Exam tip:** No resources yet and you need a price? Use the pricing calculator.
 
 </details>
 
@@ -595,9 +598,9 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Leadership wants a business case that compares the cost of running workloads in your current on-premises datacenter against running them in Azure. Which tool is designed for this comparison?** Choose one.
 
-- **a.** Azure Policy
+- **a.** Microsoft Cost Management
 - **b.** The Azure Pricing Calculator
-- **c.** Microsoft Cost Management
+- **c.** Azure Policy
 - **d.** The Total Cost of Ownership (TCO) Calculator
 
 <details>
@@ -605,9 +608,9 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Answer: d**
 
-- **a** ❌ Azure Policy enforces configuration rules on resources and has nothing to do with cost comparison.
+- **a** ❌ Cost Management analyzes actual Azure spend after deployment; it does not compare on-premises costs with Azure.
 - **b** ❌ The Pricing Calculator prices a set of Azure services you plan to deploy; it does not model your existing on-premises environment for comparison.
-- **c** ❌ Cost Management analyzes actual Azure spend after deployment; it does not compare on-premises costs with Azure.
+- **c** ❌ Azure Policy enforces configuration rules on resources and has nothing to do with cost comparison.
 - **d** ✅ The TCO Calculator models on-premises costs and the equivalent Azure costs side by side, which is exactly the migration comparison described.
 
 **The concept.** The TCO Calculator compares on-premises costs with the equivalent Azure costs.
@@ -632,34 +635,35 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe Azure management and governance*
 
-**Which Azure service provides unified data governance by helping you catalog, classify, and discover data across your organization's estate?** Choose one.
+**A company keeps data in Azure SQL Database, on-premises SQL Server and Amazon S3. It wants one place where analysts can search for datasets and see which ones hold sensitive data. Which service should it use?** Choose one.
 
-- **a.** Azure Policy
-- **b.** Azure Blueprints
+- **a.** Azure Data Factory
+- **b.** Azure Policy
 - **c.** Microsoft Purview
-- **d.** Resource locks
+- **d.** Azure Arc
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: c**
 
-- **a** ❌ Azure Policy governs how resources are configured, not the cataloging and classification of data itself.
-- **b** ❌ Blueprints package governance artifacts for repeatable deployments; they do not catalog or classify data.
-- **c** ✅ Microsoft Purview is the unified data governance and compliance solution for cataloging, classifying, and discovering data across the estate.
-- **d** ❌ Resource locks protect resources from deletion or change; they have nothing to do with data governance.
+- **a** ❌ Data Factory copies and transforms data between stores in pipelines; it moves data but does not give analysts a searchable catalog or classify sensitive content.
+- **b** ❌ Azure Policy checks how Azure resources are configured (region, tags, SKUs); it does not scan or catalog the data stored inside them, and it does not reach Amazon S3.
+- **c** ✅ Microsoft Purview scans data sources across Azure, on-premises and other clouds, builds a searchable catalog and classifies sensitive data.
+- **d** ❌ Azure Arc brings servers and Kubernetes clusters outside Azure under Azure management; it manages resources, not a searchable catalog of the data they hold.
 
-**The concept.** Microsoft Purview provides unified data governance: cataloging, classification, and discovery.
+**The concept.** Microsoft Purview is the unified data governance service across Azure, on-premises and multicloud estates.
 
-**Why this is correct.** Cataloging, classifying, and discovering data across an estate is Purview's defining purpose. Azure Policy governs resource configuration, Blueprints orchestrate deployments, and locks protect resources, so none of those govern the data itself.
+**Why this is correct.** Searching for datasets and finding where sensitive data lives, across Azure, on-premises and another cloud, is data governance, which is Microsoft Purview. Azure Arc is the tempting choice because it also spans on-premises and other clouds, but Arc manages the servers and clusters themselves, not the data catalog. Azure Policy governs resource configuration, and Data Factory moves data rather than cataloging it.
 
 **How to reason it out**
 
-1. Spot the cue: catalog, classify, and discover data.
-2. Match data governance to Microsoft Purview.
-3. Separate data governance from resource-focused tools.
+1. Identify the need: find datasets and spot sensitive data.
+2. Recognise that as data governance, not resource management.
+3. Note the estate spans Azure, on-premises and another cloud, which Purview can scan.
+4. Reject Arc (manages resources), Policy (configuration) and Data Factory (moves data).
 
-> **Exam tip:** Microsoft Purview is Azure's unified data governance and compliance solution.
+> **Exam tip:** Govern the data itself (catalog, classify, discover) with Microsoft Purview; manage the resources with other tools.
 
 </details>
 
@@ -749,34 +753,34 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 *Describe Azure management and governance*
 
-**Your resources are already deployed and you need to monitor, analyze, and control what they are actually costing, including setting a spending threshold that emails you when it is approached. Which tool provides this?** Choose one.
+**Your workloads have been running in Azure for two months. Finance wants a breakdown of what they have cost so far and an email warning if next month's spend nears an agreed limit. Which tool provides both?** Choose one.
 
-- **a.** The Total Cost of Ownership (TCO) Calculator
+- **a.** Azure Monitor
 - **b.** Microsoft Cost Management
-- **c.** The Azure Pricing Calculator
-- **d.** Azure Blueprints
+- **c.** The Azure pricing calculator
+- **d.** Azure Advisor
 
 <details>
 <summary>Show answer and explanation</summary>
 
 **Answer: b**
 
-- **a** ❌ The TCO Calculator compares on-premises with Azure; it does not track ongoing spend or send budget alerts.
-- **b** ✅ Cost Management provides cost analysis, budgets, and alerts to monitor and control actual spend on running resources.
-- **c** ❌ The Pricing Calculator only estimates cost before deployment; it cannot report on or alert against real spend.
-- **d** ❌ Azure Blueprints package governance artifacts for repeatable deployments; they do not monitor spending.
+- **a** ❌ Azure Monitor alerts on metrics and logs about resource health and performance; spending breakdowns and budget alerts live in Cost Management.
+- **b** ✅ Cost Management reads real usage: cost analysis breaks down what has been spent, and a budget with an alert emails recipients when spend reaches a threshold.
+- **c** ❌ The pricing calculator only produces estimates from values you enter; it never sees the subscription's real spend and cannot send alerts.
+- **d** ❌ Advisor suggests ways to save on running resources, but it does not report spend to date or alert on a spending limit.
 
-**The concept.** Microsoft Cost Management monitors and controls actual Azure spend with cost analysis, budgets, and alerts.
+**The concept.** Microsoft Cost Management reports and controls actual spend after deployment.
 
-**Why this is correct.** Setting a budget with an alert on real, running resources is a Cost Management capability. The Pricing Calculator and TCO Calculator are pre-deployment planning tools that never see actual usage, and Blueprints deploy governance settings rather than tracking cost.
+**Why this is correct.** Once resources are running, real spend is reported by Microsoft Cost Management: cost analysis shows where the money went, and budgets raise alerts as spend approaches a threshold. The pricing calculator is a pre-deployment estimator with no access to usage. Advisor gives recommendations rather than spend reports or limits, and Azure Monitor alerts on performance and health signals, not on cost.
 
 **How to reason it out**
 
-1. Identify the phrase: monitor and control actual spend, with a budget and alert.
-2. Match ongoing spend tracking to Microsoft Cost Management.
-3. Exclude the pre-deployment calculators and governance tools.
+1. Note that the resources already exist and real spend is wanted.
+2. Match spend-to-date plus a threshold warning to Cost Management.
+3. Exclude the estimator and the tools that watch performance or give advice.
 
-> **Exam tip:** Monitor and control real spend after deployment with Microsoft Cost Management budgets and alerts.
+> **Exam tip:** Actual spend and budget alerts after deployment: Microsoft Cost Management.
 
 </details>
 

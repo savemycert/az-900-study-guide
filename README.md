@@ -70,17 +70,17 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
   <br>Define cloud computing; the shared responsibility model; cloud models — public, private, and hybrid — and appropriate use cases for each; the consumption-based model; comparing cloud pricing models; serverless.
   - 📖 Lesson: [What Is Cloud Computing? An Azure AZ-900 Guide](https://www.savemycert.com/revision/azure-fundamentals/what-is-cloud-computing-azure/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
   - Must know: Cloud computing is the on-demand delivery of compute, storage, and networking over the internet, paid for on a pay-as-you-go basis.
-  - Must know: The consumption-based model means you pay only for the resources you use, with no large up-front purchase and no charge for idle capacity.
+  - Must know: The consumption-based model means you pay only for the resources you use, with no large up-front purchase and no charge for capacity you have not requested.
 - [ ] **Describe the benefits of using cloud services**
   <br>The benefits of high availability and scalability in the cloud; the benefits of reliability and predictability; the benefits of security and governance; the benefits of manageability in the cloud.
   - 📖 Lesson: [Benefits of Cloud Services: An Azure AZ-900 Guide](https://www.savemycert.com/revision/azure-fundamentals/benefits-of-cloud-services-azure/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: High availability keeps applications running with minimal downtime, backed by provider service-level agreements (SLAs).
-  - Must know: Scalability adds or removes resources to meet demand: vertical scaling changes one resource's power (scale up/down), while horizontal scaling changes the number of resources (scale out/in).
+  - Must know: High availability keeps applications running with minimal downtime through redundancy; an SLA states the provider's uptime commitment.
+  - Must know: Read an SLA as allowed downtime: in a 30-day month 99.9% allows about 43 minutes, 99.95% about 22, and 99.99% about 4; each extra nine divides downtime by ten.
 - [ ] **Describe cloud service types**
   <br>Infrastructure as a service (IaaS), platform as a service (PaaS), and software as a service (SaaS); identifying appropriate use cases for each cloud service type.
   - 📖 Lesson: [IaaS vs PaaS vs SaaS: Cloud Service Types Explained](https://www.savemycert.com/revision/azure-fundamentals/iaas-paas-saas-azure/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: The three cloud service types are IaaS, PaaS, and SaaS; moving up the ladder, the provider manages more and you manage less.
-  - Must know: IaaS rents infrastructure and gives you the most control; you manage the operating system and everything above it.
+  - Must know: The three cloud service types are IaaS, PaaS, and SaaS; moving up the ladder the provider manages more, you manage less, and flexibility falls (IaaS most flexible, SaaS least flexible but easiest to start).
+  - Must know: IaaS: the provider maintains hardware, connectivity and physical security; you own the OS, network and storage configuration, and everything above. Azure update tooling and scale sets do not change that.
 
 ### Domain 2: Describe Azure architecture and services
 
@@ -91,23 +91,23 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Describe the core architectural components of Azure**
   <br>Azure regions, region pairs, and sovereign regions; availability zones; Azure datacenters; Azure resources and resource groups; subscriptions; management groups; the hierarchy of resource groups, subscriptions, and management groups.
   - 📖 Lesson: [Azure Regions, Availability Zones & Resource Hierarchy](https://www.savemycert.com/revision/azure-fundamentals/azure-regions-availability-zones-architecture/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: A region is a group of datacenters in one area; regions belong to geographies, and you choose a region when you deploy.
-  - Must know: Region pairs join two regions hundreds of miles apart for disaster recovery and replication; sovereign regions like Azure Government are isolated for compliance.
+  - Must know: Datacenters make up regions and regions make up geographies; the finest placement you can choose is a region plus, where offered, an availability zone, never a specific datacenter.
+  - Must know: Regions differ in latency, service availability, price and compliance; some services, such as Microsoft Entra ID, Azure Traffic Manager and Azure DNS, are global and have no region.
 - [ ] **Describe Azure compute and networking services**
   <br>Comparing compute types — containers, virtual machines, and functions; virtual machine options including Azure Virtual Machines, Virtual Machine Scale Sets, availability sets, and Azure Virtual Desktop; the resources required for virtual machines; application hosting options — web apps, containers, and virtual machines; virtual networking — the purpose of Azure virtual networks, subnets, peering, Azure DNS, Azure VPN Gateway, and ExpressRoute; public and private endpoints.
   - 📖 Lesson: [Azure Compute & Networking Services Explained](https://www.savemycert.com/revision/azure-fundamentals/azure-compute-networking-services/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
   - Must know: Compute options trade control for convenience: virtual machines give the most control, containers add portability, and Azure Functions need the least management.
-  - Must know: Azure Functions is serverless and event-driven, and you pay per execution, so idle code costs almost nothing.
+  - Must know: Containers share the host operating system kernel and package only the app and its dependencies; a VM runs a full guest operating system.
 - [ ] **Describe Azure storage services**
   <br>Comparing Azure Storage services; storage tiers; redundancy options; storage account options and storage types; options for moving files — AzCopy, Azure Storage Explorer, and Azure File Sync; migration options — Azure Migrate and Azure Data Box.
   - 📖 Lesson: [Azure Storage Services, Tiers & Redundancy: AZ-900](https://www.savemycert.com/revision/azure-fundamentals/azure-storage-services/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: Azure Blob Storage is object storage for unstructured data (images, video, backups); Azure Files is managed SMB/NFS file shares; Queue Storage is messaging; Table Storage is NoSQL key-value; Disk Storage provides virtual machine disks.
-  - Must know: Blob access tiers trade storage cost against access cost: hot (frequent), cool (infrequent), cold (rare), and archive (rarely accessed, cheapest to store, with an hours-long retrieval latency).
+  - Must know: Azure Blobs store unstructured objects by URL; Azure Files are SMB/NFS shares many machines mount; Azure Queues hold messages for asynchronous work; Azure Tables are NoSQL key-value; Azure Disks are block volumes attached to a VM as a local drive.
+  - Must know: Hot, cool, and cold are online tiers (immediate reads); archive is offline and cheapest to store. Minimum retention is 30 days for cool, 90 for cold, and 180 for archive, with a prorated early deletion charge.
 - [ ] **Describe Azure identity, access, and security**
   <br>Directory services — Microsoft Entra ID and Microsoft Entra Domain Services; authentication methods — single sign-on (SSO), multifactor authentication (MFA), and passwordless; external identities; Microsoft Entra Conditional Access; Azure role-based access control (RBAC); the concept of Zero Trust; the defense-in-depth model; the purpose of Microsoft Defender for Cloud.
   - 📖 Lesson: [Azure Identity, Access & Security: AZ-900 Guide](https://www.savemycert.com/revision/azure-fundamentals/azure-identity-access-security/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: Microsoft Entra ID is Azure's cloud identity and directory service — formerly named Azure Active Directory (Azure AD) — that stores accounts and verifies sign-ins; Microsoft Entra Domain Services adds managed, traditional domain features like domain join and Kerberos.
-  - Must know: Authentication methods include single sign-on (sign in once for many apps), multi-factor authentication (two or more factors for strong protection), and passwordless (replacing the password with the Authenticator app, Windows Hello, or a security key).
+  - Must know: Microsoft Entra ID (formerly Azure AD) is the cloud identity and directory service; Microsoft Entra Domain Services adds managed domain join, Group Policy and Kerberos/NTLM without you running domain controllers, unlike self-managed AD DS on Azure VMs.
+  - Must know: SSO gives one identity and one sign-in for many apps; MFA needs two or more factor categories (know, have, are), and location is not one of them; passwordless replaces the password with a device plus PIN or biometric, still two categories.
 
 ### Domain 3: Describe Azure management and governance
 
@@ -118,23 +118,23 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 - [ ] **Describe cost management in Azure**
   <br>Factors that can affect costs in Azure; the pricing calculator; cost management capabilities in Azure; the purpose of tags.
   - 📖 Lesson: [Azure Cost Management: Estimate, Monitor, and Reduce Cloud Spend](https://www.savemycert.com/revision/azure-fundamentals/azure-cost-management/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: Azure costs depend on resource type, usage, region, network egress, and subscription or billing type.
-  - Must know: Use the Pricing Calculator to estimate the cost of Azure services before you deploy them.
+  - Must know: Azure costs depend on resource type, consumption, maintenance (leftover resources), geography, network traffic, subscription type, and Azure Marketplace purchases.
+  - Must know: Deallocating a VM stops its compute charges, but its disks keep billing; deleting a VM can leave disks and public IPs behind (depending on delete options), and they keep billing until removed.
 - [ ] **Describe features and tools in Azure for governance and compliance**
   <br>The purpose of Microsoft Purview in Azure; the purpose of Azure Policy; the purpose of resource locks.
   - 📖 Lesson: [Azure Governance and Compliance: Purview, Policy, and Resource Locks](https://www.savemycert.com/revision/azure-fundamentals/azure-governance-compliance-policy/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: Microsoft Purview provides unified data governance and compliance through data cataloging, classification, and discovery across your estate.
-  - Must know: Azure Policy enforces organizational rules on resources, using effects like audit (flag) and deny (block non-compliant resources).
+  - Must know: Microsoft Purview governs data across Azure, on-premises and other clouds: its data map and catalog find data, classification labels sensitive data, lineage shows how data flows, and data loss prevention helps stop sensitive data leaking.
+  - Must know: Azure Policy governs resource configuration with rules such as allowed regions, required tags, allowed SKUs and required settings like HTTPS-only storage.
 - [ ] **Describe features and tools for managing and deploying Azure resources**
   <br>The Azure portal; Azure Cloud Shell, Azure CLI, and Azure PowerShell; the purpose of Azure Arc; infrastructure as code (IaC); Azure Resource Manager (ARM) and ARM templates.
   - 📖 Lesson: [Azure Management and Deployment Tools: Portal, CLI, PowerShell, Arc and IaC](https://www.savemycert.com/revision/azure-fundamentals/azure-management-deployment-tools/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: The Azure portal is the web-based graphical interface (GUI) for managing Azure and building dashboards; best for learning and one-off changes.
-  - Must know: Azure Cloud Shell is a browser-based shell, already authenticated, that comes preloaded with the Azure CLI and Azure PowerShell.
+  - Must know: The Azure portal is the web-based GUI for managing Azure; dashboards are views of pinned tiles that start private and, when shared, become Azure resources whose access follows Azure RBAC.
+  - Must know: Azure Cloud Shell is a browser-based Bash or PowerShell shell (portal or shell.azure.com) with the Azure CLI and Azure PowerShell preinstalled; it runs as you, and files persist only if you attach a storage account.
 - [ ] **Describe monitoring tools in Azure**
   <br>The purpose of Azure Advisor; Azure Service Health; Azure Monitor, including Log Analytics, Azure Monitor alerts, and Azure Monitor Application Insights.
   - 📖 Lesson: [Azure Monitoring Tools: Advisor, Service Health and Azure Monitor](https://www.savemycert.com/revision/azure-fundamentals/azure-monitoring-tools-advisor-monitor/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-  - Must know: Azure Advisor gives personalized recommendations across five categories: cost, security, reliability, operational excellence, and performance.
-  - Must know: Azure Service Health tells you whether an Azure service issue, planned maintenance, or health advisory is affecting your specific resources, unlike the generic public Azure status page.
+  - Must know: Azure Advisor gives free, personalized recommendations across five categories: cost, security (from Microsoft Defender for Cloud), reliability, operational excellence, and performance; you can postpone or dismiss them.
+  - Must know: Azure Monitor collects the data (for example, that a VM is idle); Azure Advisor turns that kind of usage into an actionable recommendation (resize or shut it down).
 
 ## How to study for AZ-900
 
