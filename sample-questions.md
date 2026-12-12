@@ -558,7 +558,7 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Your team is designing a new web solution and needs an estimated monthly cost of the Azure services it will use before anything is created in the subscription. Which tool should you use?** Choose one.
 
-- **a.** An Azure Migrate business case
+- **a.** An Azure Catalyst business case
 - **b.** Cost analysis in Microsoft Cost Management
 - **c.** Azure Advisor cost recommendations
 - **d.** The Azure pricing calculator
@@ -568,14 +568,14 @@ For many more, with the same explanation on every option, use the [AZ-900 practi
 
 **Answer: d**
 
-- **a** ❌ An Azure Migrate business case is built from discovered on-premises servers you plan to migrate, not from a new design with no existing workload.
+- **a** ❌ An Azure Catalyst business case is built from discovered on-premises servers you plan to migrate, not from a new design with no existing workload.
 - **b** ❌ Cost analysis reports on spend that has already happened in a subscription; a design that has not been deployed has no costs to analyze.
 - **c** ❌ Advisor recommends savings on resources that are already running; it does not price a solution that does not exist yet.
 - **d** ✅ The pricing calculator lets you add the planned services, choose sizes, regions and hours, and returns an estimated monthly total without provisioning anything.
 
 **The concept.** The Azure pricing calculator estimates the cost of a planned configuration before deployment.
 
-**Why this is correct.** The pricing calculator is a modelling tool: you add the services you intend to use, set options such as size, region, tier and hours, and it returns an estimate. Nothing is provisioned and nothing is charged. Cost analysis and Advisor both work from resources that already exist, and an Azure Migrate business case starts from on-premises servers that are being migrated, so neither fits a brand-new design with nothing deployed.
+**Why this is correct.** The pricing calculator is a modelling tool: you add the services you intend to use, set options such as size, region, tier and hours, and it returns an estimate. Nothing is provisioned and nothing is charged. Cost analysis and Advisor both work from resources that already exist, and an Azure Catalyst (formerly Azure Migrate) business case starts from on-premises servers that are being migrated, so neither fits a brand-new design with nothing deployed.
 
 **How to reason it out**
 
