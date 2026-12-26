@@ -1,8 +1,8 @@
 # AZ-900 Study Guide: Microsoft Certified: Azure Fundamentals
 
-A free, open study guide for the **Microsoft Certified: Azure Fundamentals (AZ-900)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Microsoft Certified: Azure Fundamentals (AZ-900)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -58,11 +58,11 @@ Microsoft publishes each weight as a range (for example 30–35%). The figures h
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Describe cloud concepts
 
-**Weight: 28%.** Cloud computing fundamentals: cloud models, the benefits of cloud services, and the IaaS/PaaS/SaaS service types. Official weighting 25–30%.
+**Weight: 28%.** Cloud computing fundamentals: cloud models, the benefits of cloud services, and the IaaS/PaaS/SaaS service types.
 
 📝 Revision notes: [Domain 1: Describe cloud concepts](notes/domain-1-describe-cloud-concepts.md)
 
@@ -84,7 +84,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Describe Azure architecture and services
 
-**Weight: 38%.** Azure's core architectural components and its compute, networking, storage, and identity/access/security services. Official weighting 35–40%.
+**Weight: 38%.** Azure's core architectural components and its compute, networking, storage, and identity/access/security services.
 
 📝 Revision notes: [Domain 2: Describe Azure architecture and services](notes/domain-2-describe-azure-architecture-and-services.md)
 
@@ -111,7 +111,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Describe Azure management and governance
 
-**Weight: 34%.** Cost management, governance and compliance tooling, resource deployment and management tools, and monitoring. Official weighting 30–35%.
+**Weight: 34%.** Cost management, governance and compliance tooling, resource deployment and management tools, and monitoring.
 
 📝 Revision notes: [Domain 3: Describe Azure management and governance](notes/domain-3-describe-azure-management-and-governance.md)
 
@@ -138,10 +138,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for AZ-900
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [AZ-900 revision notes](https://www.savemycert.com/revision/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [AZ-900 revision notes](https://www.savemycert.com/revision/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [AZ-900 practice questions](https://www.savemycert.com/practice/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [AZ-900 mock exam](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [AZ-900 mock exam](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [AZ-900 cheat sheet](https://www.savemycert.com/cheat-sheet/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -152,9 +152,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [Microsoft AZ-900 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900): the official source (Microsoft Learn)
 - [AZ-900 certification overview](https://www.savemycert.com/certifications/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide)
-- [AZ-900 revision notes](https://www.savemycert.com/revision/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): every lesson, free to read
+- [AZ-900 revision notes](https://www.savemycert.com/revision/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): every lesson, free with an account
 - [AZ-900 practice questions](https://www.savemycert.com/practice/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): with an explanation on every option
-- [AZ-900 mock exams](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): full-length and timed
+- [AZ-900 mock exams](https://www.savemycert.com/mocks/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [AZ-900 cheat sheet](https://www.savemycert.com/cheat-sheet/azure-fundamentals/?utm_source=github&utm_medium=readme&utm_campaign=az-900-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
